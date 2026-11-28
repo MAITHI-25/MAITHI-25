@@ -1,4 +1,4 @@
-# Hey, I'm Maithi! 👋
+# Hey, I'm Maithili 👋
 
 Welcome to my GitHub!
 
